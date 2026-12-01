@@ -17,7 +17,6 @@ Detailed analysis of the blog's writing voice, tone, structure, and patterns —
 - **Leads with the problem or hook** — no throat-clearing. Opens with the tension, not the background. "Sometimes you need a device that..." "Every major LLM lab could cryptographically sign their model outputs today."
 - **Short paragraphs** — frequently single-sentence paragraphs for emphasis. "None of it matters anymore." "Literal. Uncontrolled. Flames."
 - **Bold for emphasis** — key phrases bolded inline, not just headers. Used to punch important concepts.
-- **Em dashes everywhere** — primary tool for asides, clarification, and rhythm. Strongly prefers em dashes over parentheses or commas for interjections.
 - **Headers are informal and descriptive** — "The Boot Dance", "Two Worlds, One Device", "It Gets Worse". Not academic section numbering.
 - **Numbered lists for sequences** — technical procedures get numbered steps. Conceptual points get bullets.
 - **Fragments used intentionally** — for rhythm and emphasis. "No external flash programmer." "Same split." "That felt good."
