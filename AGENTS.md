@@ -59,7 +59,7 @@ Astro-based personal website with hack.css theme, hosted on GitHub Pages.
 
 ## Writing Style
 
-See [docs/writing-style.md](docs/writing-style.md) for a detailed analysis of the blog's voice and tone. Key traits: conversational and direct, dry humor, concrete numbers over vague claims, em dashes for asides, short declarative punchlines after longer explanations, profanity used deliberately for emphasis, generous with credit, opinionated without hedging. When drafting or editing blog posts, match this voice.
+See [docs/writing-style.md](docs/writing-style.md) for a detailed analysis of the blog's voice and tone. Key traits: conversational and direct, dry humor, concrete numbers over vague claims, short declarative punchlines after longer explanations, profanity used deliberately for emphasis, generous with credit, opinionated without hedging. When drafting or editing blog posts, match this voice.
 
 ## Deployment
 
