@@ -1,5 +1,29 @@
 [
   {
+    "author": "Emily St. John Mandel",
+    "category": "book",
+    "date_added": "2026-12-10",
+    "recommended_by": [
+      "ED"
+    ],
+    "status": "queued",
+    "title": "Station Eleven",
+    "url": "https://en.wikipedia.org/wiki/Station_Eleven",
+    "year": 2014
+  },
+  {
+    "author": "Emily St. John Mandel",
+    "category": "book",
+    "date_added": "2026-12-10",
+    "recommended_by": [
+      "ED"
+    ],
+    "status": "queued",
+    "title": "Sea of Tranquility",
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Tranquility_(novel)",
+    "year": 2022
+  },
+  {
     "category": "movie",
     "date_added": "2026-11-15",
     "director": "Travis Knight",
