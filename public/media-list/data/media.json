@@ -1,5 +1,17 @@
 [
   {
+    "author": "Karen Pryor",
+    "category": "book",
+    "date_added": "2026-12-15",
+    "recommended_by": [
+      "MO"
+    ],
+    "status": "queued",
+    "title": "Don't Shoot the Dog",
+    "url": "https://en.wikipedia.org/wiki/Don%27t_Shoot_the_Dog",
+    "year": 1984
+  },
+  {
     "author": "Emily St. John Mandel",
     "category": "book",
     "date_added": "2026-12-10",
