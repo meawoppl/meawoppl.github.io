@@ -1,5 +1,185 @@
 [
   {
+    "author": "Dan Simmons",
+    "category": "series",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Hyperion Cantos",
+    "url": "https://en.wikipedia.org/wiki/Hyperion_Cantos",
+    "year": 1989
+  },
+  {
+    "author": "Walter M. Miller Jr.",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "A Canticle for Leibowitz",
+    "url": "https://en.wikipedia.org/wiki/A_Canticle_for_Leibowitz",
+    "year": 1959
+  },
+  {
+    "author": "Dennis E. Taylor",
+    "category": "series",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Bobiverse",
+    "url": "https://en.wikipedia.org/wiki/Dennis_E._Taylor",
+    "year": 2016
+  },
+  {
+    "author": "Gene Wolfe",
+    "category": "series",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "The Book of the New Sun",
+    "url": "https://en.wikipedia.org/wiki/The_Book_of_the_New_Sun",
+    "year": 1980
+  },
+  {
+    "author": "William Gibson",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Neuromancer",
+    "url": "https://en.wikipedia.org/wiki/Neuromancer",
+    "year": 1984
+  },
+  {
+    "author": "Devon Eriksen",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Theft of Fire",
+    "url": "https://www.devoneriksen.com/products/theft-of-fire-orbital-space-1",
+    "year": 2023
+  },
+  {
+    "author": "Neal Stephenson",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Snow Crash",
+    "url": "https://en.wikipedia.org/wiki/Snow_Crash",
+    "year": 1992
+  },
+  {
+    "author": "C. S. Lewis",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "That Hideous Strength",
+    "url": "https://en.wikipedia.org/wiki/That_Hideous_Strength",
+    "year": 1945
+  },
+  {
+    "author": "Tinkered Thinking",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "White Mirror",
+    "url": "https://infinitebooks.com/products/white-mirror",
+    "year": 2025
+  },
+  {
+    "author": "Tom Holland",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Dominion: The Making of the Western Mind",
+    "url": "https://en.wikipedia.org/wiki/Dominion_(Holland_book)",
+    "year": 2019
+  },
+  {
+    "author": "Kim Stanley Robinson",
+    "category": "series",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Mars Trilogy",
+    "url": "https://en.wikipedia.org/wiki/Mars_trilogy",
+    "year": 1992
+  },
+  {
+    "author": "Neal Stephenson",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "Seveneves",
+    "url": "https://en.wikipedia.org/wiki/Seveneves",
+    "year": 2015
+  },
+  {
+    "author": "Larry Niven and Jerry Pournelle",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "The Mote in God's Eye",
+    "url": "https://en.wikipedia.org/wiki/The_Mote_in_God%27s_Eye",
+    "year": 1974
+  },
+  {
+    "author": "Hannu Rajaniemi",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "The Quantum Thief",
+    "url": "https://en.wikipedia.org/wiki/The_Quantum_Thief",
+    "year": 2010
+  },
+  {
+    "author": "Alfred Bester",
+    "category": "book",
+    "date_added": "2026-12-29",
+    "recommended_by": [
+      "CK"
+    ],
+    "status": "queued",
+    "title": "The Stars My Destination",
+    "url": "https://en.wikipedia.org/wiki/The_Stars_My_Destination",
+    "year": 1956
+  },
+  {
     "author": "Karen Pryor",
     "category": "book",
     "date_added": "2026-12-15",
@@ -1598,7 +1778,9 @@
     "author": "John Scalzi",
     "year": 2005,
     "url": "https://en.wikipedia.org/wiki/Old_Man%27s_War",
-    "recommended_by": []
+    "recommended_by": [
+      "CK"
+    ]
   },
   {
     "title": "LCD Soundsystem",
@@ -6256,6 +6438,7 @@
     "recommended_by": [
       "AMC",
       "BMB",
+      "CK",
       "DSG",
       "MP"
     ],
@@ -6470,6 +6653,7 @@
     "recommended_by": [
       "AC",
       "ALV",
+      "CK",
       "PL",
       "UN"
     ],
@@ -6757,6 +6941,7 @@
     "category": "book",
     "checked": true,
     "recommended_by": [
+      "CK",
       "TBR"
     ],
     "status": "queued",
@@ -6980,7 +7165,8 @@
     "category": "book",
     "status": "queued",
     "recommended_by": [
-      "AD"
+      "AD",
+      "CK"
     ],
     "author": "Pierce Brown",
     "year": 2014,
@@ -7518,6 +7704,7 @@
     "category": "book",
     "status": "queued",
     "recommended_by": [
+      "CK",
       "EK",
       "JWE",
       "MEA"
@@ -7667,6 +7854,7 @@
     "category": "book",
     "checked": true,
     "recommended_by": [
+      "CK",
       "PGS"
     ],
     "status": "queued",
@@ -9894,7 +10082,8 @@
     "category": "series",
     "status": "queued",
     "recommended_by": [
-      "ALV"
+      "ALV",
+      "CK"
     ],
     "author": "Christopher Ruocchio",
     "year": 2018,
@@ -10129,6 +10318,7 @@
     "status": "queued",
     "recommended_by": [
       "AB",
+      "CK",
       "LL"
     ],
     "author": "Peter Watts",
@@ -10792,6 +10982,7 @@
     "status": "queued",
     "checked": true,
     "recommended_by": [
+      "CK",
       "NR"
     ],
     "author": "David Deutsch"
@@ -11223,6 +11414,7 @@
     "status": "queued",
     "checked": true,
     "recommended_by": [
+      "CK",
       "NR"
     ],
     "author": "Neal Stephenson"
@@ -11253,6 +11445,7 @@
     "status": "queued",
     "checked": true,
     "recommended_by": [
+      "CK",
       "NR"
     ],
     "author": "Greg Egan"
@@ -11263,6 +11456,7 @@
     "status": "queued",
     "checked": true,
     "recommended_by": [
+      "CK",
       "NR"
     ],
     "author": "Ted Chiang"
@@ -11857,7 +12051,8 @@
     "category": "book",
     "date_added": "2026-04-18",
     "recommended_by": [
-      "BJ"
+      "BJ",
+      "CK"
     ],
     "status": "queued",
     "title": "Dungeon Crawler Carl"
