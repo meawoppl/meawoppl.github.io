@@ -1,14 +1,15 @@
 [
   {
     "author": "Dan Simmons",
-    "category": "series",
+    "category": "book",
     "date_added": "2026-12-29",
+    "rating": 4,
     "recommended_by": [
       "CK"
     ],
-    "status": "queued",
-    "title": "Hyperion Cantos",
-    "url": "https://en.wikipedia.org/wiki/Hyperion_Cantos",
+    "status": "done",
+    "title": "Hyperion",
+    "url": "https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)",
     "year": 1989
   },
   {
@@ -51,10 +52,11 @@
     "author": "William Gibson",
     "category": "book",
     "date_added": "2026-12-29",
+    "rating": 5,
     "recommended_by": [
       "CK"
     ],
-    "status": "queued",
+    "status": "done",
     "title": "Neuromancer",
     "url": "https://en.wikipedia.org/wiki/Neuromancer",
     "year": 1984
@@ -75,10 +77,11 @@
     "author": "Neal Stephenson",
     "category": "book",
     "date_added": "2026-12-29",
+    "rating": 5,
     "recommended_by": [
       "CK"
     ],
-    "status": "queued",
+    "status": "done",
     "title": "Snow Crash",
     "url": "https://en.wikipedia.org/wiki/Snow_Crash",
     "year": 1992
@@ -135,10 +138,11 @@
     "author": "Neal Stephenson",
     "category": "book",
     "date_added": "2026-12-29",
+    "rating": 5,
     "recommended_by": [
       "CK"
     ],
-    "status": "queued",
+    "status": "done",
     "title": "Seveneves",
     "url": "https://en.wikipedia.org/wiki/Seveneves",
     "year": 2015
